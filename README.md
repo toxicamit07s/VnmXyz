@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="preview.jpg" alt="AMIT — TOXIC HUB" width="230" style="border-radius:50%" />
+<img src="preview.jpg" alt="VnmXyz" width="230" style="border-radius:50%" />
 
-# 🦚 AMIT — TOXIC HUB
+# 🦚 VnmXyz
 
-**Root Access to My Own Destiny…** ᏡᏪᏭᏱᏮ ᏡᏪᏭᏱᏮ 🌸
+**𝓡𝓪𝓭𝓮 𝓡𝓪𝓭𝓮 🦚🌸** 𝗕𝗶𝗼 🌼
 
 Personal **link-in-bio** page of **AMIT** — [@TOXICAMIT07s](https://github.com/toxicamit07s)
 
@@ -82,6 +82,6 @@ Pages rebuilds automatically in about a minute — refresh **[the live URL](http
 
 <div align="center">
 
-Made with 💚 by **AMIT** · *TOXIC HUB*
+Made with 💚 by **AMIT** · *VnmXyz*
 
 </div>
