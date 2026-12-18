@@ -58,25 +58,6 @@ A single-page, mobile-first personal hub. The whole site is **one self-contained
 
 </div>
 
-## 🚀 Project Structure
-
-```
-VnmXyz/
-├── index.html     # the entire site (HTML + CSS + JS + images inlined)
-├── preview.jpg    # preview / profile image used in this README
-└── README.md
-```
-
-## 🛠️ Deploy / Update
-
-Hosted free on **GitHub Pages** from the `main` branch (root).
-
-```bash
-# make a change, then publish
-git add -A
-git commit -m "Update site"
-git push
-```
 
 Pages rebuilds automatically in about a minute — refresh **[the live URL](https://toxicamit07s.github.io/VnmXyz/)**.
 
