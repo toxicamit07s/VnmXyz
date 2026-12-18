@@ -12,7 +12,7 @@
 
 [![Live Demo](https://img.shields.io/badge/▶_LIVE_DEMO-toxicamit07s.github.io%2FVnmXyz-00f5d4?style=for-the-badge&labelColor=0a1830)](https://toxicamit07s.github.io/VnmXyz/)
 [![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-ff006e?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0a1830)](https://toxicamit07s.github.io/VnmXyz/)
-[![Made with HTML](https://img.shields.io/badge/Made_with-HTML5-e34f26?style=for-the-badge&logo=html5&logoColor=white&labelColor=0a1830)](https://developer.mozilla.org/docs/Web/HTML)
+
 
 **🔗 [toxicamit07s.github.io/VnmXyz](https://toxicamit07s.github.io/VnmXyz/)**
 
