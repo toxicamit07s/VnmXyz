@@ -29,7 +29,8 @@
 [![Instagram](https://img.shields.io/badge/Instagram-@_trio__army__7s_-e4405f?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_trio__army__7s_)
 
 </div>
-## 🌸 About
+ 
+ ## 🌸 About
 
 A single-page, mobile-first personal hub. The whole site is **one self-contained `index.html`** — every photo is embedded as base64, so there are **no external files and no build step**. Powered by a flower-sky background with falling petals, a floating flip card, a swipeable gallery, and a folder of hand-picked links.
 
@@ -56,16 +57,6 @@ A single-page, mobile-first personal hub. The whole site is **one self-contained
 | 🍿 Entertainment Zone | 5 |
 | **Total** | **45** |
 
-## 🔗 Connect
-
-<div align="center">
-
-[![YouTube](https://img.shields.io/badge/YouTube-@vnmxyz-ff0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@vnmxyz)
-[![Telegram](https://img.shields.io/badge/Telegram-@toxicamit07s-26a5e4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/toxicamit07s)
-[![GitHub](https://img.shields.io/badge/GitHub-toxicamit07s-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/toxicamit07s)
-[![Instagram](https://img.shields.io/badge/Instagram-@_trio__army__7s_-e4405f?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_trio__army__7s_)
-
-</div>
 
 
 Pages rebuilds automatically in about a minute — refresh **[the live URL](https://toxicamit07s.github.io/VnmXyz/)**.
